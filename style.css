@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    transition: 1s;
+}
+.container {
+    width: 1216px;
+    margin: auto;
+    border: 1px solid black;
+}
+body.darkMode {
+    background: #222;
+    color: #fff;
+    transition: 1s;
+}
+.banner {
+    width: 100%;
+    height: 600px;
+    background: url("./images/my_site_banner_1.png") no-repeat center/cover;
+    position: relative;
+}
+.navbar {
+    width: 1216px;
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #8e8e8e5e;
+    border: 1px solid black;
+    position: fixed;
+    z-index: 5;
+}
+.nav_logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: url("./log/my_logo.png") no-repeat center/cover;
+    cursor: pointer;
+    transform: rotate(0deg);
+    animation: nav_anime 10s linear infinite ;
+}
+@keyframes nav_anime {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.right_box {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.call_number {
+    width: 420px;
+    height: 100px;
+    border-radius: 10px;
+    background: #ffffff4f;
+    position: absolute;
+    top: 70px;
+    left: 660px;
+    padding-left: 30px;
+    padding-top: 20px;
+    z-index: 1;
+    display: none;
+}
+.romb {
+    width: 35px;
+    height: 35px;
+    background: #ffffff4f;
+    transform: rotate(45deg);
+    position: absolute;
+    right: 15px;
+    bottom: 79px;
+}
+.cancel {
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    color: #fff;
+    position: absolute;
+    bottom: 90px;
+    left: -10px;
+    cursor: pointer;
+}
+.call_center {
+    width: 40px;
+    height: 40px;
+    background: url("./icons/call.svg") no-repeat center/cover;
+    cursor: pointer;
+}
+.languge_box {
+    width: 80px;
+    height: 30px;
+}
+#language {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 5px;
+    background: #111;
+    color: #fff;
+    padding: 5px;
+    cursor: pointer;
+}
+.sun_mode {
+    width: 40px;
+    height: 40px;
+    background: url("./icons/sun.svg") no-repeat center/cover;
+    cursor: pointer;
+}
+.dark_mode {
+    width: 40px;
+    height: 40px;
+    background: url("./icons/moon.svg") no-repeat center/cover;
+    cursor: pointer;
+}
+#darkMode {
+    display: none;
+}
+.main {
+    width: 100%;
+    display: flex;
+    padding: 0 30px;
+    margin-top: 30px;
+}
+.main_box {
+    border: 2px solid black;
+    padding: 30px;
+    width: 50%;
+    height: 380px;
+}
+.main_box p{
+    font-size: 20px;
+}
+.main_img_1 {
+    background: url("./images/my_site_banner_2.jpg") no-repeat center/cover;
+    cursor: pointer;
+    position: relative;
+}
+.main_img_2 {
+    background: url("./images/my_site_banner_3.jpg") no-repeat center/cover;
+    cursor: pointer;
+    position: relative;
+}
+.wrappers {
+    width: 95%;
+    margin: 50px auto;
+    display: flex;
+    gap: 21px;
+    flex-wrap: wrap;
+    position: relative;
+}
+.wrapper_border {
+    width: 370px;
+    height: 440px;
+    background: linear-gradient(45deg, red, green, blue, yellow, purple, dodgerblue);
+    border-radius: 30px;
+    padding-top: 10px;
+    margin: auto;
+}
+.wrapper {
+    width: 350px;
+    height: 420px;
+    border-radius: 30px;
+    background: #222;
+    cursor: pointer;
+    margin: auto;
+}
+.wrapper:hover {
+    transform: scale(1.02);
+}
+.wrapper_1 {
+    background: url("./log/my_logo.png") no-repeat center/cover;
+}
+.wrapper_2 {
+    background: url("./images/night_light.jpg") no-repeat center/cover;
+}
+.wrapper_3 {
+    background: url("./images/IMG_20250928_191542.jpg") no-repeat center/cover;
+}
+.wrapper_4 {
+    background: url("./images/IMG_20250928_191639.jpg") no-repeat center/cover;
+}
+.wrapper_5 {
+    background: url("./images/IMG_20250928_192022.jpg") no-repeat center/cover;
+}
+.wrapper_6 {
+    background: url("./images/cedes.jpg") no-repeat center/cover;
+}
+.wrap {
+    width: 800px;
+    height: 520px;
+    border-radius: 40px;
+    position: absolute;
+    left: 190px;
+    z-index: 1;
+    color: red;
+    display: none;
+}
+.wrap h1 {
+    font-size: 50px;
+    position: absolute;
+    right: 0;
+    top: -20px;
+    cursor: pointer;
+}
+.wrapper_1_big {
+    background: url("./log/my_logo.png") no-repeat center/cover;
+}
+.wrapper_5_big {
+    background: url("./images/IMG_20250928_192022.jpg") no-repeat center/cover;
+}
+.wrapper_3_big {
+    background: url("./images/IMG_20250928_191542.jpg") no-repeat center/cover;
+}
+.wrapper_4_big {
+    background: url("./images/IMG_20250928_191639.jpg") no-repeat center/cover;
+}
+.wrapper_6_big {
+    background: url("./images/cedes.jpg") no-repeat center/cover;
+}
+.wrapper_2_big {
+    background: url("./images/night_light.jpg") no-repeat center/cover;
+}
+.footers {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px;
+    gap: 30px;
+    background: #0000003b;
+    position: relative;
+}
+.footer {
+    width: 550px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.598);
+    margin: auto;
+    border-radius: 40px 0 40px 0;
+    display: flex;
+    gap: 10px;
+    padding: 50px 40px; 
+    align-items: center;
+}
+.foot_icon {
+    width: 50px;
+    height: 50px;
+    background: red;
+}
+.foot_icon_1 {
+    background: url("./icons/facebook.svg") no-repeat center/cover;
+}
+.foot_icon_2 {
+    background: url("./icons/tiktok.svg") no-repeat center/cover;
+}
+.foot_icon_3 {
+    background: url("./icons/gmail.svg") no-repeat center/cover;
+}
+.foot_icon_4 {
+    background: url("./icons/telegram.svg") no-repeat center/cover;
+}
+.foot_profile_1 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: url("./images/profileimg.jpg") no-repeat center/cover;
+    cursor: pointer;
+}
+.foot_profile_2 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: url("./images/profiletext.jpg") no-repeat center/cover;
+    cursor: pointer;
+}
+.foot_profile_big {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: url("./images/profileimg.jpg") no-repeat center/cover;
+    position: absolute;
+    top: -100px;
+    left: 360px;
+    cursor: pointer;
+    display: none;
+}
+.foot_profile_big_text {
+    background: url("./images/profiletext.jpg") no-repeat center/cover;
+}
+.foot_profile_big_cancel {
+    width: 80px;
+    height: 80px;
+    color: red;
+    font-size: 30px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
